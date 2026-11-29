@@ -2,11 +2,11 @@
 
 ## Recently Commented Files
 <!-- BLOG-POST-LIST:START -->
-- [Update 2020-11-16-Newsbank.md and 2020-11-16-the-glasgow-herald.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/affdd035fdd3ca6e2ef0c2ddc0d93bdd855d98a0)
-- [Updated with the latest blog posts](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/d0772a16fc9bd938ef649037ac25dbc9cb5d7696)
-- [Update 1978-11-24-the-evening-times.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/aa24dc805c9a86e1a8be95522732dd4c21329c5c)
-- [Updated with the latest blog posts](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/d9d5d0b5a0385afc34797d636123a947c05a2ff8)
-- [Update workflow to delete old runs with new settings](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/b29de6f1c38575625c6920f86486e59f2a92cff1)
+- [Update biography.md, books.md, and 2 more files...](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/efc3a89417501eefbd730b1102a8639f1330ecc4)
+- [Update 1977-11-27-london-palladium.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/6ce03463d08d7f8c8b19a749de2c20c343f3cc9c)
+- [Update 1979-11-26-the-evening-times.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/18adc85dff1abccf5a9244ac4579e301c2f9a7ad)
+- [Update 1985-11-30-music-week.md, 2020-05-23-d-sides-orphans-and-oddit…](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/e2c0a9962c90537092900c76fa1c88900b8fc5d9)
+- [Update categories.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/e22ef08e822ac12625b6a27490824d3611c20341)
 <!-- BLOG-POST-LIST:END -->
 
 ## :notebook: Also read the wiki for examples of code used
