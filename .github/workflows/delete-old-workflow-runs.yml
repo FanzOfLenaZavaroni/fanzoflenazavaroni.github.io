@@ -3,7 +3,7 @@ name: Delete all workflow runs
 on:
   workflow_dispatch:        # manual trigger
   schedule:
-    - cron: "0 19 * * 0"    # every Sunday at 20:00
+    - cron: "50 18 * * 0"
 
 jobs:
   cleanup:
