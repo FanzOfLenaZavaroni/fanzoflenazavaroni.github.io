@@ -12,10 +12,10 @@ permalink: /discography/promotional-discs/:name
 last_modified_at: 1 January 2024
 ---
 
-<div style="background-color: #f3f3f3; padding: 10px; border-radius: 5px; text-align: center; display: flex; justify-content: space-evenly;">
-<a href="/discography/singles/1981-09-25-somewhere-south-of-macon-uk">« 1981 - Official UK Release</a>
-<a href="/discography/promotional-discs/1979-11-09-somewhere-south-of-macon-promo">1979 - Promo Release &#x2714;</a>
-<a href="/discography/singles/1980-somewhere-south-of-macon-france">1980 - France Release »</a>
+<div style="background-color: #f3f3f3; padding: 10px 20px; border-radius: 5px; display: flex; justify-content: space-between; align-items: center;">
+<a style="flex: 1; text-align: left;" href="/discography/singles/1981-09-25-somewhere-south-of-macon-uk">« 1981 - Official UK Release</a>
+<p style="font-size: 24px; margin: 0; text-align: center; padding: 0 15px;">1979 - Promo Release</p>
+<a style="flex: 1; text-align: right;" href="/discography/singles/1980-somewhere-south-of-macon-france">1980 - France Release »</a>
 </div>
 
 <h2 id="infobox1"><a href="#infobox1">Somewhere South Of Macon - Promo - Side A</a></h2>
