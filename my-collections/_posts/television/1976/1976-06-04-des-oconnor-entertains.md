@@ -1,13 +1,11 @@
 ---
 layout: post
-before: "First Broadcast On "
-after: " with a repeat on 10 December 1976 and another repeat on 3 September 1977"
+before: "Series 1 Episode dated "
 title: Des O'Connor Entertains &#124; 4 June 1976
 maintitle: Des O'Connor Entertains
-subtitle: Series 1
 description: Lena appears in a comedy sketch with Des, and performs Some Of These Days.
 post_description: Lena appears in a comedy sketch with Des, and performs Some Of These Days.
-categories: [Television-London Weekend Television (LWT), Des O'Connor, OnThisDay4June, OnThisDay10December, OnThisDayDay3September]
+categories: [Television-London Weekend Television (LWT), Des O'Connor, OnThisDay4June, OnThisDay3December, OnThisDay10December, OnThisDay3September]
 last_modified_at: 23 December 2023
 ---
 
@@ -40,8 +38,14 @@ last_modified_at: 23 December 2023
 <li><strong>Production Company</strong> ATV</li>
 </ul>
 
-<h2 id="infobox4"><a href="#infobox4">Repeat: 10 December 1976</a></h2>
-<p>UK Regions That repearted the programme based on the Broadcast page for the Times newspaper, 10 December 1976</p>
+<h2 id="infobox4"><a href="#infobox4">Repeat: 3 December 1976</a></h2>
+<p>UK Regions That repearted the programme based on the Broadcast page for the Times newspaper, 3 December 1976</p>
+<ul>
+<li>Midlands (ATV)</li>
+</ul>
+
+<h2 id="infobox5"><a href="#infobox5">Repeat: 10 December 1976</a></h2>
+<p>UK Regions That repearted the programme based on the Broadcast page for the Derby Daily Telegraph newspaper, 10 December 1976</p>
 <ul>
 <li>Associated Television (ATV)</li>
 <li>Anglia Television</li>
@@ -55,7 +59,7 @@ last_modified_at: 23 December 2023
 <li>Yorkshire Television</li>
 </ul>
 
-<h2 id="infobox5"><a href="#infobox5">Repeat: 3 September 1977</a></h2>
+<h2 id="infobox6"><a href="#infobox6">Repeat: 3 September 1977</a></h2>
 <ul>
 <li>London Weekend Television (LWT)</li>
 </ul>
