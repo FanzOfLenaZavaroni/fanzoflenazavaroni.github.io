@@ -2,11 +2,11 @@
 
 ## Recently Commented Files
 <!-- BLOG-POST-LIST:START -->
-- [Update biography.md, books.md, and 2 more files...](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/efc3a89417501eefbd730b1102a8639f1330ecc4)
-- [Update 1977-11-27-london-palladium.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/6ce03463d08d7f8c8b19a749de2c20c343f3cc9c)
-- [Update 1979-11-26-the-evening-times.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/18adc85dff1abccf5a9244ac4579e301c2f9a7ad)
-- [Update 1985-11-30-music-week.md, 2020-05-23-d-sides-orphans-and-oddit…](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/e2c0a9962c90537092900c76fa1c88900b8fc5d9)
-- [Update categories.md](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/e22ef08e822ac12625b6a27490824d3611c20341)
+- [Update 1978-12-02-emma.md, 1999-12-02-daily-express.md, and 1976-06-0…](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/5e13d2615f731965dfb38883b89ec6faf1e48345)
+- [Update 1979-11-09-somewhere-south-of-macon-Promo.md, 1981-09-25-somew…](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/de933644ce7d43c7e295f1f412b1abfd271c90c3)
+- [Change cron schedule for old workflow runs cleanup](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/ea9b58a72a7c53358243caacd5467e0cfb4ec45c)
+- [Update cron schedule for README update workflow](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/7a2515cfd41d93edd69b491204bc4c28907fe1cd)
+- [Updated with the latest blog posts](https://github.com/FanzOfLenaZavaroni/fanzoflenazavaroni.github.io/commit/9cbee32173f54a9e87673df32b2b1afcac5394e6)
 <!-- BLOG-POST-LIST:END -->
 
 ## :notebook: Also read the wiki for examples of code used
