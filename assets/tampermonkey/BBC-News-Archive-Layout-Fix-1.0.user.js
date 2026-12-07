@@ -48,7 +48,6 @@
     if (mainTable) {
         mainTable.removeAttribute('width');
         mainTable.style.setProperty('width', '100%', 'important');
-        mainTable.style.setProperty('max-width', '1200px', 'important');
         mainTable.style.setProperty('margin', '0 auto', 'important');
 
         const cells = mainTable.querySelectorAll('td');
