@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net
 // @version      1.0
 // @description  Forces page width, manages image visibility, and scales up the main body text size.
-// @author       User
+// @author       Robcamstone
 // @match        http://*.bbc.co.uk/*/*.stm
 // @match        https://*.bbc.co.uk/*/*.stm
 // @grant        none
