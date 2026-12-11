@@ -4,7 +4,7 @@ title: Blogs
 maintitle: Blogs
 ---
 
-{% assign posts = site.categories["Blogs"] %}
+{% assign posts = site.categories["Blog"] %}
 {% assign years = "" | split: "" %}
 
 {% for post in posts %}

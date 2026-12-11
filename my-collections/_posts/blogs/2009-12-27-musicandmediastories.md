@@ -2,10 +2,11 @@
 layout: post
 title: Music And Media Stories &#124; 27 December 2009
 maintitle: Music And Media Stories
+suffix: ": The Wrath of Solomon - Part 2 by John McCready"
 subtitle: The Wrath of Solomon - Part 2 by John McCready
 description: The Wrath of Solomon by John McCready - Part 2
 post_description: The Wrath of Solomon by John McCready - Part 2
-categories: [Blogs, John McCready, OnThisDay27December]
+categories: [Blog, OnThisDay27December]
 last_modified_at: 10 December 2023
 ---
 
