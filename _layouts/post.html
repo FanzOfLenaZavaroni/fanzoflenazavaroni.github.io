@@ -160,6 +160,14 @@ layout: default
 
 {%- comment -%}
 ---------------------------------------------------------
+Private Life (with Year Anchor)
+---------------------------------------------------------
+{%- endcomment -%}
+{% elsif category == "Private Life" %}
+  <a href="/category/{{ category | slugify }}#{{ page.date | date: '%Y' }}">{{ category }}</a>
+
+{%- comment -%}
+---------------------------------------------------------
 The Stage and Television Today (with Year Anchor)
 ---------------------------------------------------------
 {%- endcomment -%}
