@@ -1,11 +1,11 @@
 ---
 layout: post
-title: Solid Gold Sixty with Tom Browne &#124; 17 February 1974
+title: Solid Gold Sixty with Tom Browne &#124; 3 March 1974
 maintitle: Solid Gold Sixty with Tom Browne
-subtitle: Lena Zavaroni's single Ma! (He’s Making Eyes At Me) moved up the charts from number 30 to number 16
+subtitle: Lena Zavaroni's single Ma! (He’s Making Eyes At Me) moved up the charts from number 13 to number 10
 description: BBC Radio 1 Medium Wave (BBC Radio 2 VHF joined the programme for the top 20).
 post_description: BBC Radio 1 Medium Wave (BBC Radio 2 VHF joined the programme for the top 20).
-categories: [BBC Radio 1, BBC Radio 2, Tom Browne, OnThisDay17February]
+categories: [Radio-BBC Radio 1, Radio-BBC Radio 2, Tom Browne, OnThisDay3March]
 last_modified_at: 2 March 2026
 ---
 
@@ -45,42 +45,42 @@ last_modified_at: 2 March 2026
 
 <h2  id="infobox1"><a href="#infobox1">BBC Radio 1</a></h2>
 <ul>
-<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/radio1/england/1974-02-17#at-16.00">Solid Gold Sixty with Tom Browne starts at 16:00hrs</a></li>
+<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/radio1/england/1974-03-03#at-16.00">Solid Gold Sixty with Tom Browne starts at 16:00hrs</a></li>
 <li>BBC Radio 1's first air date was on 30 September 1967 it was only transmitted on Medium Wave using amplitude modulation it would get an VHF channel that's rollout would start on 1 September 1988, starting with Central Scotland, the Midlands and the north of England.</li>
 </ul>
 
 <h2  id="infobox2"><a href="#infobox2">BBC Radio 2</a></h2>
 <ul>
-<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/service_bbc_radio_two/1974-02-17#at-18.00">The Top Twenty with Tom Browne as Radio 1 starts at 18:00hrs</a></li>
+<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/service_bbc_radio_two/1974-03-03#at-18.00">The Top Twenty with Tom Browne as Radio 1 starts at 18:00hrs</a></li>
 <li>BBC Radio 2's first air date was on 30 September 1967 it was a replacement for the Light Programme it was transmitter on VHF using frequency modulation in 1973 a subcarrier was added to the transmission which allowed the broadcasting of content in stereo.</li>
 </ul>
 
 <h2  id="infobox3"><a href="#infobox3">UK Official Singles Chart</a></h2>
 <ul>
-<li><a class="external-link" href="https://www.officialcharts.com/charts/singles-chart/19740210/7501/">10 February 1974 - 16 February 1974</a></li>
+<li><a class="external-link" href="https://www.officialcharts.com/charts/singles-chart/19740224/7501/">24 February 1974 - 2 March 1974</a></li>
 </ul>
 
 <ol class="columns2">
-<li>Tiger Feet - Mud</li>
 <li>Devil Gate Drive - Suzi Quatro</li>
-<li>The Man Who Sold The World - Lulu</li>
-<li>Teenage Rampage - The Sweet</li>
-<li>Solitaire - Andy Williams</li>
-<li>Dance With The Devil - Cozy Powell</li>
+<li>Jealous Mind - Alvin Stardust</li>
+<li>The Air That I Breathe - The Hollies</li>
 <li>Wombling Song - Wombles</li>
-<li>Rockin' Roll Baby - The Stylistics</li>
-<li>All Of My Life - Diana Ross</li>
-<li>The Show Must Go On - Leo Sayer</li>
-<li>How Come? - Ronnie Lane & Slim Chance</li>
-<li>Teenage Lament '74 - Alice Cooper</li>
-<li>Teenage Dream - Marc Bolan & T.Rex</li>
-<li>Love On A Mountain Top - Robert Knight</li>
-<li>Living For The City - Stevie Wonder</li>
+<li>Rebel Rebel - david bowie</li>
+<li>Tiger Feet - Mud</li>
+<li>You're Sixteen - Ringo Starr</li>
+<li>Remember (Sha-La-La-La) - Bay City Rollers</li>
+<li>The Man Who Sold The World - Lulu</li>
 <li>Ma! (He's Making Eyes At Me) - Lena Zavaroni</li>
-<li>Radar Love - Golden Earring</li>
-<li>Forever - Roy Wood</li>
+<li>The Most Beautiful Girl - Charlie Rich</li>
 <li>Love's Theme - Love Unlimited Orchestra</li>
-<li>You Won't Find Another Fool Like Me Ft. Lyn Paul - The New Seekers</li>
+<li>Solitaire - Andy Williams</li>
+<li>Never Never Gonna Give Ya Up - Barry White</li>
+<li>Billy - Don't Be A Hero - Paper Lace</li>
+<li>It's You - Freddie Starr</li>
+<li>Jet - Paul McCartney And Wings</li>
+<li>Rockin' Roll Baby - The Stylistics</li>
+<li>Happiness Is Me And You - Gilbert O'Sullivan</li>
+<li>Burn Baby Burn - Hudson-Ford</li>
 </ol>
 
 <h2  id="infobox4"><a href="#infobox4">Differences In Dates</a></h2>

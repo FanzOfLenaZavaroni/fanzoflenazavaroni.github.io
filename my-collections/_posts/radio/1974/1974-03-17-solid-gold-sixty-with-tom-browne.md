@@ -1,11 +1,11 @@
 ---
 layout: post
-title: Solid Gold Sixty with Tom Browne &#124; 10 February 1974
+title: Solid Gold Sixty with Tom Browne &#124; 17 March 1974
 maintitle: Solid Gold Sixty with Tom Browne
-subtitle: Lena Zavaroni’s single Ma! (He’s Making Eyes At Me) enters the charts at number 30
+subtitle: Lena Zavaroni's single Ma! (He’s Making Eyes At Me) moved down the charts from number 13 to number 10
 description: BBC Radio 1 Medium Wave (BBC Radio 2 VHF joined the programme for the top 20).
 post_description: BBC Radio 1 Medium Wave (BBC Radio 2 VHF joined the programme for the top 20).
-categories: [BBC Radio 1, BBC Radio 2, Tom Browne, OnThisDay10February]
+categories: [Radio-BBC Radio 1, Radio-BBC Radio 2, Tom Browne, OnThisDay17March]
 last_modified_at: 2 March 2026
 ---
 
@@ -24,16 +24,8 @@ last_modified_at: 2 March 2026
 {% assign prev_index = index | minus: 1 %}
 {% assign next_index = index | plus: 1 %}
 
-{% assign prev = nil %}
-{% assign next = nil %}
-
-{% if prev_index >= 0 %}
-  {% assign prev = tb_posts[prev_index] %}
-{% endif %}
-
-{% if next_index < tb_posts.size %}
-  {% assign next = tb_posts[next_index] %}
-{% endif %}
+{% assign prev = tb_posts[prev_index] %}
+{% assign next = tb_posts[next_index] %}
 
 <div style="background-color: #f3f3f3; padding: 10px; border-radius: 5px; text-align: center; display: flex; justify-content: space-evenly;">
 
@@ -53,42 +45,42 @@ last_modified_at: 2 March 2026
 
 <h2  id="infobox1"><a href="#infobox1">BBC Radio 1</a></h2>
 <ul>
-<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/radio1/england/1974-02-10#at-16.00">Solid Gold Sixty with Tom Browne starts at 16:00hrs</a></li>
+<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/radio1/england/1974-03-17#at-16.00">Solid Gold Sixty with Tom Browne starts at 16:00hrs</a></li>
 <li>BBC Radio 1's first air date was on 30 September 1967 it was only transmitted on Medium Wave using amplitude modulation it would get an VHF channel that's rollout would start on 1 September 1988, starting with Central Scotland, the Midlands and the north of England.</li>
 </ul>
 
 <h2  id="infobox2"><a href="#infobox2">BBC Radio 2</a></h2>
 <ul>
-<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/service_bbc_radio_two/1974-02-10#at-18.00">The Top Twenty with Tom Browne as Radio 1 starts at 18:00hrs</a></li>
+<li><a class="external-link" href="https://genome.ch.bbc.co.uk/schedules/service_bbc_radio_two/1974-03-17#at-18.00">The Top Twenty with Tom Browne as Radio 1 starts at 18:00hrs</a></li>
 <li>BBC Radio 2's first air date was on 30 September 1967 it was a replacement for the Light Programme it was transmitter on VHF using frequency modulation in 1973 a subcarrier was added to the transmission which allowed the broadcasting of content in stereo.</li>
 </ul>
 
 <h2  id="infobox3"><a href="#infobox3">UK Official Singles Chart</a></h2>
 <ul>
-<li><a class="external-link" href="https://www.officialcharts.com/charts/singles-chart/19740203/7501/">3 february 1974 - 9 february 1974</a></li>
+<li><a class="external-link" href="https://www.officialcharts.com/charts/singles-chart/19740310/7501/">10 March 1974 - 16 March 1974</a></li>
 </ul>
 
 <ol class="columns2">
-<li>Tiger Feet - Mud</li>
-<li>Teenage Rampage - The Sweet</li>
-<li>Dance With The Devil - Cozy Powell</li>
-<li>Solitaire - Andy Williams</li>
-<li>The Man Who Sold The World - Lulu</li>
-<li>Rockin' Roll Baby - The Stylistics</li>
-<li>The Show Must Go On - Leo Sayer</li>
-<li>You Won't Find Another Fool Like Me Ft. Lyn Paul - The New Seekers</li>
-<li>All Of My Life - Diana Ross</li>
-<li>Forever - Roy Wood</li>
-<li>Radar Love - Golden Earring</li>
-<li>How Come? - Ronnie Lane & Slim Chance</li>
-<li>Love On A Mountain Top - Robert Knight</li>
+<li>billy - don't be a hero - paper lace</li>
+<li>Jealous Mind - Alvin Stardust</li>
+<li>The Air That I Breathe - The Hollies</li>
+<li>The Most Beautiful Girl - Charlie Rich</li>
+<li>You're Sixteen - Ringo Starr</li>
 <li>Devil Gate Drive - Suzi Quatro</li>
-<li>Teenage Lament '74 - Alice Cooper</li>
-<li>My Coo-Ca-Choo - Alvin Stardust</li>
-<li>Living For The City - Stevie Wonder</li>
-<li>Teenage Dream - Marc Bolan & T.Rex</li>
+<li>Remember (Sha-La-La-La) - Bay City Rollers</li>
+<li>Jet - Paul McCartney And Wings</li>
+<li>It's You - Freddie Starr</li>
 <li>Wombling Song - Wombles</li>
+<li>I Get A Little Sentimental Over You Ft. Lyn Paul - The New Seekers</li>
+<li>Candle In The Wind - Elton John</li>
+<li>Rebel Rebel - David Bowie</li>
+<li>Ma! (He's Making Eyes At Me) - Lena Zavaroni</li>
+<li>Burn Baby Burn - Hudson-Ford</li>
+<li>Never Never Gonna Give Ya Up - Barry White</li>
+<li>School Love - Barry Blue</li>
 <li>Love's Theme - Love Unlimited Orchestra</li>
+<li>Jambalaya - The Carpenters</li>
+<li>Happiness Is Me And You - Gilbert O'Sullivan</li>
 </ol>
 
 <h2  id="infobox4"><a href="#infobox4">Differences In Dates</a></h2>

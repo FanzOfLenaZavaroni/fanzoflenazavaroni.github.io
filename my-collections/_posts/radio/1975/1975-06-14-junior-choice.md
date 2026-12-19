@@ -5,7 +5,7 @@ maintitle: Junior Choice
 subtitle: BBC Radio 1 Medium Wave (also on BBC Radio 2 VHF)
 description: Lena chats on the BBC Radio show presented by Ed Stewart.
 post_description: Lena chats on the BBC Radio show presented by Ed Stewart.
-categories: [BBC Radio 1, BBC Radio 2, Junior Choice, OnThisDay14June]
+categories: [Radio-BBC Radio 1, Radio-BBC Radio 2, Junior Choice, OnThisDay14June]
 ---
 
 <h2 id="infobox1" class="infobox"><a href="#infobox1">Summary</a></h2>

@@ -5,7 +5,7 @@ maintitle: Alyn Ainsworth and the BBC Radio Orchestra
 subtitle: BBC Radio 2
 description: with Lena Zavaroni, The Mike Sammes Singers and Allan Stewart.
 post_description: with Lena Zavaroni, The Mike Sammes Singers and Allan Stewart.
-categories: [BBC Radio 2, OnThisDay5January]
+categories: [Radio-BBC Radio 2, OnThisDay5January]
 ---
 
 <table id="contributors">

@@ -7,7 +7,7 @@ maintitle: Saturday Night is Gala Night
 subtitle: A Century of Song 1881-1981
 description: A concert of British music from the Royal Albert Hall, London in association with the Music Publishers Association of Great Britain to celebrate their centenary.
 post_description: A concert of British music from the Royal Albert Hall, London in association with the Music Publishers Association of Great Britain to celebrate their centenary.
-categories: [BBC Radio 2, OnThisDay17October, OnThisDay26December]
+categories: [Radio-BBC Radio 2, OnThisDay17October, OnThisDay26December]
 last_modified_at: 26 December 2023
 ---
 

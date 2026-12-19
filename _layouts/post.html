@@ -105,6 +105,16 @@ layout: default
     {% assign mag = category | remove: "Magazine-" %}
     <a href="/category/magazine#{{ mag | slugify }}">{{ mag }}</a>
 
+  {%- comment -%}
+  ---------------------------------------------------------
+  Radio-* categories
+  ---------------------------------------------------------
+  {%- endcomment -%}
+  {% elsif category contains "Radio-" %}
+
+    {% assign rad = category | remove: "Radio-" %}
+    <a href="/category/radio#{{ rad | slugify }}">{{ rad }}</a>
+
 
   {%- comment -%}
   ---------------------------------------------------------

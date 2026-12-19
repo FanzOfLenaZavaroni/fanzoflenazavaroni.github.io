@@ -5,7 +5,7 @@ maintitle: Variety Club
 subtitle: "BBC Radio 2: Martin Dale invites you to Join the audience at the BBC Variety Club in Manchester for an hour's cabaret"
 description: Martin Dale invites you to Join the audience at the BBC Variety Club in Manchester for an hour's cabaret.
 post_description: Martin Dale invites you to Join the audience at the BBC Variety Club in Manchester for an hour's cabaret.
-categories: [BBC Radio 2, OnThisDay17October]
+categories: [Radio-BBC Radio 2, OnThisDay17October]
 ---
 
 <h2 id="contributors"><a href="#contributors">Contributors</a></h2>
