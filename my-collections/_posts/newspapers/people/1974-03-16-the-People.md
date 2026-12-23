@@ -6,7 +6,7 @@ suffix: ": Lena has 'divi' for Vernons"
 subtitle: Pick of the Day
 description: Lena has 'divi' for Vernons
 post_description: Lena has 'divi' for Vernons
-categories: [Newspaper-People, OnThisDay16March]
+categories: [Newspaper-The People, OnThisDay16March]
 last_modified_at: 15 June 2023
 ---
 
