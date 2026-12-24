@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 404 Error
-description: The requested page could not be found. This Page is going nowhere!
+description: The requested page could not be found.
 permalink: 404.html
 sitemap: false
 ---
@@ -15,7 +15,9 @@ sitemap: false
   }
 </script>
 
-<h2>{{ page.title }}</h2>
+<h1 class="post-title p-name" itemprop="name headline" id="{{ page.title }}"><a href="#{{ page.title }}">{{ page.title }}</a></h1>
+
+<h2 class="split">{{ page.description }}</h2>
 
 <gcse:search></gcse:search>
 
