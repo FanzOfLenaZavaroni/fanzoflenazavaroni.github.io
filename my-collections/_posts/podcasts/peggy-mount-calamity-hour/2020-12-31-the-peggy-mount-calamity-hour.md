@@ -5,25 +5,22 @@ maintitle: The Peggy Mount Calamity Hour
 subtitle: The 70s Stop Here/The New Year Show
 description: The 70s Stop Here/The New Year Show
 post_description: The 70s Stop Here/The New Year Show
-categories: [Discography Podcasts, The Peggy Mount Calamity Hour, The 70s Stop Here, The New Year Show, OnThisDay31December]
+categories: [Discography Podcasts, OnThisDay31December]
 tags: podcasts
 permalink: /discography/podcasts/:name
-last_modified_at: 30 December 2023
+last_modified_at: 29 December 2026
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
-<figure class="fig3">
-<table>
-<tr>
-<th style="width:20%;" class="top"><img src="/assets/images/Parental_Advisory_Strong_Language_2002.png" class="full-width" /></th>
-<td style="width:80%;"><iframe title="The 70s Stop Here/The New Year Show" allowtransparency="true" height="150" width="100%" style="border: none; min-width: min(100%, 430px);" scrolling="no" data-name="pb-iframe-player" src="https://www.podbean.com/player-v2/?from=embed&i=ybsd8-f63e1e-pb&share=1&download=1&fonts=Arial&skin=f6f6f6&font-color=&rtl=0&logo_link=&btn-skin=12&size=150"></iframe>
+<div style="height: 135px; overflow: hidden;">
+<iframe src="https://www.listennotes.com/podcasts/the-peggy-mount/the-70s-stop-herethe-new-MxVF9L-Je4n/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
+
 <cite>The comments on Lena start at 00:32:14</cite>
-</td>
-</tr>
-<tr id="infobox2" class="split"><th colspan="2">Summary</th></tr>
-<tr>
-<td colspan="2">
+
+<h2 id="infobox2"><a href="#infobox2">Summary</a></h2>
+
 <blockquote>
 <p>HOOTS! Grab the hand-sanitiser, whatever's left of the scotch and remember to stick a lump of coal in your pocket for The Peggy Mount Hogmanay Hour!</p>
 <p>Messrs Velvet, Blackout and Bognops rouse from their festive sloth to see in the new year, or perhaps more pertinently see out the old.</p>
@@ -32,14 +29,6 @@ last_modified_at: 30 December 2023
 <p>Which of our heroes was dragged out and around the houses at midnight at the end of December as a six year old? Which of them finds himself trapped in a time-vortex as New Year's Eve replays its televisual self verbatim and the new year becomes the old year again? And who suffers an on-mic flashback to day zero of a pathological trifle aversion? Forget your old acquaintances, and find out...</p>
 <p>(NOTE: If you want to count down to midnight with us in the show, start the podcast at 23:12:10. That's twelve minutes and ten seconds past eleven o'clock at night. Lovely stuff.)</p>
 </blockquote>
+
 <cite><a class="external-links" href="https://iporlemedia.podbean.com/e/the-70s-stop-herethe-new-year-show">Podbean</a></cite>
-</td></tr>
-</table>
-</figure>
-
-<br />{: .clear}
-
-<style>
-#infobox2 {scroll-margin-top: -3px;}
-</style>
 

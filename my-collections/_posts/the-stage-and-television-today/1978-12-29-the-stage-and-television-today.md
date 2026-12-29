@@ -6,37 +6,24 @@ suffix: ": Star billing for Lena at Spa summer show"
 subtitle: Star billing for Lena at Spa summer show.
 description: Star billing for Lena at Spa summer show.
 post_description: Star billing for Lena at Spa summer show.
-image: /assets/images/The Stage and Television Today/1978-12-29-The Stage and Television Today-front-Cover.jpg
 categories: [The Stage and Television Today, OnThisDay29December]
 ---
 
-<figure class="fig1">
-<a href="/assets/images/The Stage and Television Today/1978-12-29-The Stage and Television Today-front-Cover.jpg"><img src="/assets/images/The Stage and Television Today/1978-12-29-The Stage and Television Today-front-Cover.jpg" class="full-width zoom-in"/></a>
-<figcaption>
-<strong>Front Cover</strong>
-<p></p>
-</figcaption>
-</figure>
+<h2 id="infobox1"><a href="#infobox1">Article Details</a></h2>
 
-<figure class="fig2">
-<a href="/assets/images/The Stage and Television Today/1978-12-29-The Stage and Television Today-03-cropped.jpg"><img src="/assets/images/The Stage and Television Today/1978-12-29-The Stage and Television Today-03.jpg" class="full-width zoom-in"/></a>
-<figcaption>
-<strong>Page 3</strong>
-</figcaption>
-</figure>
+<ul>
+<li>Lena was to top the bill at the <a href="/1979-07-05-spa-theatre-bridlington">Spa Theatre, Bridlington</a> from 5 July 1979 until 8 September 1979.</li>
+<li>Lena was the youngest ever artist to appear on <a href="/1974-02-14-top-of-the-pops">Top of The Pops</a>.</li>
+<li>Lena was the youngest every star to headline her own summer show at the <a href="/1975-07-13-the-congress-theatre-eastbourne">Congress Theatre, Eastbourne</a>.</li>
+<li>Listed who would be the supporting acts at Bridlington.</li>
+</ul>
 
-<br />{: .clear}
+<h2 id="infobox2"><a href="#infobox2">Supporting Stars</a></h2>
 
-<style>
-.fig1 {float:left; width:49%;}
-
-.fig2 {float:right; width:49%;}
-
-figcaption {float:left; width:100%;}
-
-@media screen and (orientation:portrait) {
-.fig1, .fig2 {float:left; width:100%;}
-figcaption {float:left; width:100%; margin-bottom: 10px;}
-}
-</style>
+<ul>
+<li><strong>Comedy Duo:</strong> Cannon and Ball.</li>
+<li><strong>Bolton Comedian:</strong> Stu Francis.</li>
+<li><strong>Singer:</strong> Berni Flint.</li>
+<li><strong>Dancers:</strong> The Second Generation.</li>
+</ul>
 

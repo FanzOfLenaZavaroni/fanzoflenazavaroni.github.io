@@ -170,6 +170,14 @@ layout: default
 
 {%- comment -%}
 ---------------------------------------------------------
+Discography Podcasts (with Year Anchor)
+---------------------------------------------------------
+{%- endcomment -%}
+{% elsif category == "Discography Podcasts" %}
+  <a href="/category/{{ category | slugify }}#{{ page.date | date: '%Y' }}">{{ category }}</a>
+
+{%- comment -%}
+---------------------------------------------------------
 Private Life (with Year Anchor)
 ---------------------------------------------------------
 {%- endcomment -%}

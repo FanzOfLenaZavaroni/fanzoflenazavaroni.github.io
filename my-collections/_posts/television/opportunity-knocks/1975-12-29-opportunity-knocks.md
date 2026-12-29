@@ -6,7 +6,7 @@ subtitle: Variety Club Award Show (1975)
 description: Lena appears as last year's winner, to present the award to the 1975 recipient, The Frank Jennings Syndicate.
 post_description: Lena appears as last year's winner, to present the award to the 1975 recipient, The Frank Jennings Syndicate.
 categories: [Television-Thames, Opportunity Knocks, Hughie Green, OnThisDay29December]
-last_modified_at: 13 January 2024
+last_modified_at: 29 December 2026
 ---
 
 {% assign tb_posts = site.categories["Opportunity Knocks"] | sort: "date" %}
@@ -49,40 +49,34 @@ last_modified_at: 13 January 2024
 
 </div>
 
-Lena appears as last year's winner, to present the award to the 1975 recipient, The Frank Jennings Syndicate.
-
-<div class="responsive-video"><iframe width="480" height="360" src="https://www.youtube.com/embed/vYCHI8eQsd0?rel=0amp;start=440" frameborder="0" allowfullscreen></iframe></div>
-
 <br />
 
-<figure class="fig3">
-<h2 id="cast"><a href="#cast">Cast</a></h2>
-<table>
-<tr><th style="width:50%;">Presenter</th><td style="width:50%;">Hughie Green</td></tr>
-<tr style="outline: 4px dashed darkorange; outline-offset: -4px;" id="lz"><th>On screen participant</th><td>Lena Zavaroni</td></tr>
-<tr><th>On screen participant</th><td>Champagne</td></tr>
-<tr><th>On screen participant</th><td>Wayne King</td></tr>
-<tr><th>On screen participant</th><td>Tammy Jones</td></tr>
-<tr><th>On screen participant</th><td>Tony Monopoly</td></tr>
-<tr><th>On screen participant</th><td>Pam Ayres</td></tr>
-<tr><th>On screen participant</th><td>The Frank Jennings Syndicate</td></tr>
-<tr><th>On screen participant</th><td>Tom O'Connor</td></tr>
-<tr><th>On screen participant</th><td>The Wimbledon Lyric Players</td></tr>
-</table>
-</figure>
+<p>Lena appears as last year's winner, to present the award to the 1975 recipient, The Frank Jennings Syndicate.</p>
 
-<figure class="fig3">
-<h2 id="crew"><a href="#crew">Crew</a></h2>
-<table>
-<tr><th style="width:50%;">Programme associate</th><td style="width:50%;">Doris Barry</td></tr>
-<tr><th>Programme associate</th><td>Len Marten</td></tr>
-<tr><th>Executive producer</th><td>Jack Andrews</td></tr>
-<tr><th>Designer</th><td>Bill Laslett</td></tr>
-<tr><th>Producer</th><td>Keith Beckett</td></tr>
-<tr><th>Director</th><td>Keith Beckett</td></tr>
-<tr><th>Musical accompaniment</th><td>Bob Sharples And his Music</td></tr>
-</table>
-</figure>
+<h2 id="infobox1"><a href="#infobox1">Cast</a></h2>
 
-<br />{: .clear}
+<ul>
+<li><strong>Presenter:</strong> Hughie Green</li>
+<li><strong>On screen participant:</strong> Lena Zavaroni</li>
+<li><strong>On screen participant:</strong> Champagne</li>
+<li><strong>On screen participant:</strong> Wayne King</li>
+<li><strong>On screen participant:</strong> Tammy Jones</li>
+<li><strong>On screen participant:</strong> Tony Monopoly</li>
+<li><strong>On screen participant:</strong> Pam Ayres</li>
+<li><strong>On screen participant:</strong> The Frank Jennings Syndicate</li>
+<li><strong>On screen participant:</strong> Tom O'Connor</li>
+<li><strong>On screen participant:</strong> The Wimbledon Lyric Players</li>
+</ul>
+
+<h2 id="infobox2"><a href="#infobox2">Crew</a></h2>
+
+<ul>
+<li><strong>Programme associate:</strong> Doris Barry</li>
+<li><strong>Programme associate:</strong> Len Marten</li>
+<li><strong>Executive producer:</strong> Jack Andrews</li>
+<li><strong>Designer:</strong> Bill Laslett</li>
+<li><strong>Producer:</strong> Keith Beckett</li>
+<li><strong>Director:</strong> Keith Beckett</li>
+<li><strong>Musical accompaniment:</strong> Bob Sharples And his Music</li>
+</ul>
 
