@@ -11,9 +11,11 @@ tags: podcasts
 permalink: /discography/podcasts/:name
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
+<div style="height: 145px; overflow: hidden;">
 <iframe src="https://www.listennotes.com/podcasts/the-afternoon-show/lena-a-play-about-the-life-2dnr5Nqj3JY/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
 
 <p>Originally broadcast on <strong>BBC Radio Scotland</strong> and then added as a <strong>Podcast</strong> on the Radio version of <strong>BBC iPlayer</strong> which has now been rebranded as <strong>BBC Sounds</strong>, but being the BBC it was only available as a podcast for 30 Days before being taken down.</p>
 

@@ -6,18 +6,17 @@ maintitle: Two Hundred Percent
 subtitle:  "Podcast 293: This is our Everest, Part Thirty-Nine – Seaside Special, 1975"
 description: On this week’s This Is Our Everest, your intrepid heroes are at the beach for the BBC’s Seaside Special from August 1975. It affords them ample opportunity to explore their relationship with light entertainment.
 post_description: On this week’s This Is Our Everest, your intrepid heroes are at the beach for the BBC’s Seaside Special from August 1975. It affords them ample opportunity to explore their relationship with light entertainment.
-image: /assets/images/podcasts/this-is-our-everest.jpg
 categories: [Discography Podcasts, OnThisDay29April]
 tags: podcasts
 permalink: /discography/podcasts/:name
-last_modified_at: 11 February 2026
+last_modified_at: 29 December 2026
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
 <h2 style="color:#ff0000;"><svg class="icon" viewBox="0 0 640 512"><use href="/assets/icons/icons.svg#ear-slash"></use></svg> <strong>Contains Strong Language:</strong></h2>
 
-<iframe title="Embed Player" width="100%" height="180px" src="https://embed.acast.com/5e6e25fd4e83901b2aa768d1/608a5c38c64da6791b76062c" scrolling="no" frameBorder="0" style="border:none;overflow:hidden;"></iframe>
+<iframe src="https://embed.acast.com/$/5e6e25fd4e83901b2aa768d1/this-is-our-everest-part-thirty-nine-seaside-special-1975?" frameBorder="0" width="100%" height="110px" allow="autoplay"></iframe>
 
 <h2 id="infobox2" class="infobox"><a href="#infobox2">On this week’s Podcast</a></h2>
 

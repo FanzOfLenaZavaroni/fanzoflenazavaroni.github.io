@@ -11,10 +11,11 @@ permalink: /discography/podcasts/:name
 last_modified_at: 5 March 2024
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
-<table>
-<tr><td colspan="3"><iframe src="https://embed.acast.com/$/6086dcf191a5f601315cacff/hear-she-is-dr-who-bonnie-langford?feed=true" frameBorder="0" width="100%" height="128px" allow="autoplay"></iframe></td></tr>
-<tr><td colspan="3"><strong>Here She Is: </strong>Hear She Is / Travel.Radio / Bonnie Langford / Doctor Who / EastEnders / Hey Old Friend / Stephen Sondheim / Bugsy Malone</td></tr>
-</table>
+<div style="height: 135px; overflow: hidden;">
+<iframe src="https://embed.acast.com/$/6086dcf191a5f601315cacff/hear-she-is-dr-who-bonnie-langford?feed=true" frameBorder="0" width="100%" height="128px" allow="autoplay"></iframe>
+</div>
+
+<cite><strong><a class="external-link" href="https://shows.acast.com/6086dcf191a5f601315cacff/episodes/hear-she-is-dr-who-bonnie-langford">Here She Is</a>: </strong>Hear She Is / Travel.Radio / Bonnie Langford / Doctor Who / EastEnders / Hey Old Friend / Stephen Sondheim / Bugsy Malone</cite>
 

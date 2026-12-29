@@ -11,9 +11,10 @@ permalink: /discography/podcasts/:name
 last_modified_at: 2 November 2026
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
-<iframe src="https://www.listennotes.com/podcasts/danny-bakers/danny-bakers-afternoon-swkPfD73Wjl/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+<div style="height: 135px; overflow: hidden;"><iframe src="https://www.listennotes.com/podcasts/danny-bakers/danny-bakers-afternoon-swkPfD73Wjl/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
 
-<p>Approximate time into the show 00:42:56 to 00:43:47 Danny reads a message from a listener that talks about meeting Lena Zavaroni when Lena run the listener over on her bicycle.</p>
+<cite>Approximate time into the show 00:42:56 to 00:43:47 Danny reads a message from a listener that talks about meeting Lena Zavaroni when Lena run the listener over on her bicycle.</cite>
                     

@@ -12,11 +12,13 @@ permalink: /discography/podcasts/:name
 last_modified_at: 13 April 2026
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
+<div style="height: 145px; overflow: hidden;">
 <iframe src="https://www.listennotes.com/podcasts/private-passions/andrew-ohagan-bg5S3PF2RZ0/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
 
-Originally broadcast on <a class="external-link" href="https://www.bbc.co.uk/programmes/m000j2bd">BBC Radio 3</a> and then added as a podcast on the radio version of BBC iPlayer which has now been rebranded as <a class="external-link" href="https://www.bbc.co.uk/sounds/play/m000j2bd">BBC Sounds</a>.
+<p>Originally broadcast on <a class="external-link" href="https://www.bbc.co.uk/programmes/m000j2bd">BBC Radio 3</a> and then added as a podcast on the radio version of BBC iPlayer which has now been rebranded as <a class="external-link" href="https://www.bbc.co.uk/sounds/play/m000j2bd">BBC Sounds</a>.</p>
 
 <blockquote>
 <p>In a moving and personal interview the novelist and journalist Andrew O’Hagan talks to Michael Berkeley about his family and the music that inspires his writing.</p>
@@ -28,3 +30,4 @@ Originally broadcast on <a class="external-link" href="https://www.bbc.co.uk/pro
 <p>A Loftus Media production for BBC Radio 3</p>
 </blockquote>
 <cite><a class="external-link" href="https://www.listennotes.com/podcasts/private-passions/andrew-ohagan-bg5S3PF2RZ0/#episode">Listennotes</a></cite>
+

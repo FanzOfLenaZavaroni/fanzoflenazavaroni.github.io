@@ -11,9 +11,11 @@ permalink: /discography/podcasts/:name
 published: false
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
-<iframe src="https://anchor.fm/bimmmanchester/embed/episodes/Bimm-There--Done-That---Ep-2-Kojo-Osei-And-Sue-Quin-enr544/a-a44nsnn" height="102px" width="100%" frameborder="0" scrolling="no"></iframe>
+<div style="height: 145px; overflow: hidden;">
+<iframe src="https://www.listennotes.com/podcasts/bimm-there-done-that/bimm-there-done-that-ep-2-6HF3bfnjSYJ/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
 
 <blockquote>
 <p>BIMM THERE, DONE THAT &nbsp;&nbsp;A 'messy careers podcast', presented by Head of Careers &amp; Industry Liaison Damian Morgan. Episode 2: Kojo Osei &amp; Sue Quin Ever been curious about the career paths of BIMM lecturers? They've all had and continue to have interesting and varied roles in the music industry, often taking unexpected twists and turns to get where they have. In this podcast series we find out more about the people who are the heart and soul of your BIMM experience!</p>

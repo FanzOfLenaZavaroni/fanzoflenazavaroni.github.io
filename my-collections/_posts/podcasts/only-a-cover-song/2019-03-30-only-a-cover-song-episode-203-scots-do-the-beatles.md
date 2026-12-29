@@ -12,11 +12,13 @@ permalink: /discography/podcasts/:name
 last_modified_at: 13 April 2026
 ---
 
-<h2><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</h2>
+<h2 id="infobox1"><a href="#infobox1"><svg class="icon" viewBox="0 0 512 512"><use href="/assets/icons/icons.svg#globe"></use></svg> Podcast Spoken In English</a></h2>
 
+<div style="height: 135px; overflow: hidden;">
 <iframe src="https://www.listennotes.com/podcasts/only-a-cover-songs/only-a-cover-song-episode-HSvO7BfVrI6/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+</div>
 
-<h2 id="infobox1"><a href="#infobox1">Details</a></h2>
+<h2 id="infobox2"><a href="#infobox2">Details</a></h2>
 
 <ul>
 <li><strong>Load Control:</strong> Scotland</li>
@@ -35,3 +37,4 @@ last_modified_at: 13 April 2026
 <li><strong>Teenage Fanclub:</strong> The Ballad of John and Yoko</li>
 <li><strong>Lena Zavaroni:</strong> Penny Lane</li>
 </ul>
+
