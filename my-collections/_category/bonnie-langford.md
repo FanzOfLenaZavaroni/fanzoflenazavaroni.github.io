@@ -29,7 +29,7 @@ maintitle: Bonnie Langford
 {% for year in sorted_years %}
   <h2 id="{{ year }}"><a href="#{{ year }}">{{ year }}</a></h2>
   <ul>
-    {% for post in posts %}
+    {% for post in posts reversed %}
       {% assign post_year = nil %}
       {% if post.born %}
         {% assign post_year = post.born | date: "%Y" %}
